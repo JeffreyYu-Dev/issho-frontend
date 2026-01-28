@@ -1,0 +1,25 @@
+features
+
+- real time collab
+- offline
+- vim nav?
+- themes
+- personal calendar
+- sync
+- easily switch between spaces
+- workspace
+  - kanban board
+  - calendar
+  - jira like task assignment
+  - student calendar import
+  - notion like note taking
+  - obsidian like note linking
+  - global search
+  - chat links
+  - member status
+  - database integration
+  - excalidraw
+  - n8n like block builder
+  - basic automation
+  - notion like note taking(custom editor)
+  - subcribe to certain events like food hub at western
